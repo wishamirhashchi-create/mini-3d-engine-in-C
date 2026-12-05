@@ -129,7 +129,7 @@ void clamp(float *x, float min, float max){
     *x = (*x >= max) ? max : *x;
 }
 
-void oscil(float *x, float k, float max, float min){
+void oscil(float *x, float k, float max, float min){ // random ahh function 
     static int vib = 1;
     if (vib) *x += k; else *x -= k;
     
